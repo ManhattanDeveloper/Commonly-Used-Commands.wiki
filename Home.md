@@ -9,7 +9,7 @@
   * Machine Learning
     * TribeFlow
     * Neural Networks
-      * Back Propagation
+      * [Back Propagation](Back Propagation)
       * Sigmoid Activation Function
 * Functional Programming
 * Graph Theory
