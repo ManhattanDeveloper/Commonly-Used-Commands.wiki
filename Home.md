@@ -1,6 +1,9 @@
 
 * Databases
 * Algorithms
+  * Indexing
+    * tf-idf
+    * inverted index
   * Hamming Distance
   * Vantage-point Tree
   * k-d tree
