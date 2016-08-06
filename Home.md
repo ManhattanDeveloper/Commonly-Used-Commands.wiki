@@ -17,6 +17,8 @@
     * Neural Networks
       * [Back Propagation](Back Propagation)
       * Sigmoid Activation Function
+  * Computer Vision  
+    * Histograms
 * Functional Programming
 * Graph Theory
   * Clustering
