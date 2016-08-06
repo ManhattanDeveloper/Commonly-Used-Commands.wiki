@@ -1,6 +1,9 @@
 
 * Databases
 * Algorithms
+  * Hamming Distance
+  * Vantage-point Tree
+  * k-d tree
 * Amazon Web Services
   * Elastic Search
   * Lambda
@@ -17,4 +20,5 @@
   * Random Walks
 * Networking 
   * Subnetting
+
  
