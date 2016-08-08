@@ -5,9 +5,9 @@ Tf-idf or Term Frequency - Inverse Document Frequency is a technique used for da
 Tf-idf can be broken down into two parts: term frequency and inverse document frequency.  
 
 * Term frequency counts how many times your specified query appears in the document.  
-`TF = (number of times your search query appears in a document) / (number of words in the document)`
+`TF = (number of times your query appears in a document) / (number of words in the document)`
 
-* Inverse document frequency takes into account how rare the given search query is. 
+* Inverse document frequency takes into account how rare the given query is. Another way to think of it is how common is the word in your given collection.  
 `IDF = log[(Number of Documents)/(Number of Documents Containing Your Desired Word)]`
 For example, the word "a" or "of" will have a very low idf; whereas, the words "octopus" of "encyclopedia" will have a high idf. 
 
