@@ -3,7 +3,8 @@
 * Algorithms
   * Indexing
     * tf-idf
-    * inverted index
+    * inverted index  
+    * Multi-index Hashing
   * Hamming Distance
   * Vantage-point Tree
   * k-d tree
