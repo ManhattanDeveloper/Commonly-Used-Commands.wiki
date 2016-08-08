@@ -2,7 +2,7 @@
 * Databases
 * Algorithms
   * Indexing
-    * tf-idf
+    * [tf-idf] (Term Frequency Inverse Document Frequency)
     * inverted index  
     * Multi-index Hashing
   * Hamming Distance
