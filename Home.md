@@ -11,7 +11,7 @@
   * Elastic Search
   * Lambda
   * API Gateway
-* Artificial Intelligence
+* [Artificial Intelligence] (Artificial Intelligence)
   * Machine Learning
     * TribeFlow
     * Neural Networks
