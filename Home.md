@@ -8,6 +8,7 @@
   * Hamming Distance
   * Vantage-point Tree
   * k-d tree
+  * Discrete Cosine Transformation
 * Amazon Web Services
   * Elastic Search
   * Lambda
