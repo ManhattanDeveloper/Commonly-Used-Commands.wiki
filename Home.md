@@ -9,6 +9,8 @@
   * Vantage-point Tree
   * k-d tree
   * Discrete Cosine Transformation
+  * Random Forests  
+  * Logistic Regression  
 * Amazon Web Services
   * Elastic Search
   * Lambda
@@ -20,9 +22,13 @@
       * [Back Propagation](Back Propagation)
       * Sigmoid Activation Function  
       * Recurrent Neural Networks  
-      * LSTM - Long Short-term Memory
+      * LSTM - Long Short-term Memory  
+      * Recursive Neural Networks  
   * Computer Vision  
-    * Histograms
+    * Histograms  
+  * K-means  
+  * Support Vector Machine
+  * Hidden Markov Models
 * Functional Programming
 * Graph Theory
   * Clustering
