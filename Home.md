@@ -1,13 +1,14 @@
 
-* Databases
+* Data Structures  
+  * Bloom Filter
+  * k-d tree
+  * Vantage-point Tree
 * Algorithms
   * Indexing
     * [tf-idf] (Term Frequency Inverse Document Frequency)
     * inverted index  
     * Multi-index Hashing
   * Hamming Distance
-  * Vantage-point Tree
-  * k-d tree
   * Discrete Cosine Transformation
   * Random Forests  
   * Logistic Regression  
