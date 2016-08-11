@@ -20,7 +20,7 @@
   * Machine Learning
     * TribeFlow
     * Neural Networks
-      * [Back Propagation](Back Propagation)
+      * Back Propagation
       * Sigmoid Activation Function  
       * Recurrent Neural Networks  
       * LSTM - Long Short-term Memory  
