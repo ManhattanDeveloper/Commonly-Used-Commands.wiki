@@ -8,7 +8,8 @@
   * [Andrej Karpathy's Blog] (http://karpathy.github.io/)  
 
 ### Notable People
-  * Geoffrey Hinton
+  * Geoffrey Hinton  
+  * [Richard Socher](http://www.socher.org/)
 
 ### Startups
   * [Skymind](https://skymind.io/)  
