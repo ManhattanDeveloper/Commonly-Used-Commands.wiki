@@ -29,7 +29,8 @@
     * Histograms  
   * K-means  
   * Support Vector Machine
-  * Hidden Markov Models
+  * Hidden Markov Models  
+  * Markov Model Monte Carlo
 * Functional Programming
 * Graph Theory
   * Clustering
