@@ -18,6 +18,7 @@
   * API Gateway
 * [Artificial Intelligence] (Artificial Intelligence)
   * Machine Learning  
+    * Reactive Machine Learning Systems  
     * Support Vector Machine  
     * Random Forest
     * TribeFlow
