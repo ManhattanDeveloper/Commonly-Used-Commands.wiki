@@ -17,7 +17,9 @@
   * Lambda
   * API Gateway
 * [Artificial Intelligence] (Artificial Intelligence)
-  * Machine Learning
+  * Machine Learning  
+    * Support Vector Machine  
+    * Random Forest
     * TribeFlow
     * Neural Networks
       * Back Propagation
@@ -28,7 +30,7 @@
   * Computer Vision  
     * Histograms  
   * K-means  
-  * Support Vector Machine
+  
   * Hidden Markov Models  
   * Markov Model Monte Carlo
 * Functional Programming
