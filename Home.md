@@ -45,6 +45,8 @@
   * Bell Numbers  
 * Networking 
   * Subnetting  
+  * Domain Name Service  
+  * Load Balancing  
   * Communication Protocols  
     * TCP  
     * UDP  
