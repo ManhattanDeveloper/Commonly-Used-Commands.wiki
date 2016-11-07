@@ -1,8 +1,3 @@
-
-* Data Structures  
-  * Bloom Filter
-  * k-d tree
-  * Vantage-point Tree
 * Algorithms
   * Indexing
     * [tf-idf] (Term Frequency Inverse Document Frequency)
@@ -34,11 +29,22 @@
   
   * Hidden Markov Models  
   * Markov Model Monte Carlo
+
+* Data Structures  
+  * Bloom Filter
+  * k-d tree
+  * Vantage-point Tree  
+* Design Patterns  
+  * Singleton  
+  * Factory Method
 * Functional Programming
 * Graph Theory
   * Clustering
   * Random Walks
 * Networking 
-  * Subnetting
+  * Subnetting  
+  * Communication Protocols  
+    * TCP  
+    * UDP  
 
  
