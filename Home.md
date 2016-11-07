@@ -40,7 +40,9 @@
 * Functional Programming
 * Graph Theory
   * Clustering
-  * Random Walks
+  * Random Walks  
+* Mathematics  
+  * Bell Numbers  
 * Networking 
   * Subnetting  
   * Communication Protocols  
