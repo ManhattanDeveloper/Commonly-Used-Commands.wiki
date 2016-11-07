@@ -7,6 +7,14 @@
   * Discrete Cosine Transformation
   * Random Forests  
   * Logistic Regression  
+  * Sorting  
+    * Bubble Sort  
+    * Selection Sort
+    * Merge Sort  
+    * Quick Sort  
+    * Radix Sort  
+  * Searching  
+    * Binary Search  
 * Amazon Web Services
   * Elastic Search
   * Lambda
